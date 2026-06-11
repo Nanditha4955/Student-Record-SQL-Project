@@ -14,6 +14,6 @@ INSERT INTO Students
 VALUES
 (101, 'Anu', 'Female', '2003-05-10', 'CSE', 'anu@gmail.com'),
 (102, 'Rahul', 'Male', '2002-11-15', 'ECE', 'rahul@gmail.com'),
-(103, 'Sandra', 'Female', '2003-08-20', 'CSE', 'nanditha@gmail.com');
+(103, 'Sandra', 'Female', '2003-08-20', 'CSE', 'sandra@gmail.com');
 
 SELECT * FROM Students;
